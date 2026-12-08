@@ -42,6 +42,7 @@ Legenda: ✅ coberto pelo curso · 🟡 parcial · ❌ não coberto (estudar pel
 | Data quality nas camadas Silver/Gold | ✅ | `08/1 - Expectations`, `05/8 - Constraints` |
 | (Extra) DDL/DML Delta: CTAS, MERGE, CLONE, Time Travel | ✅ | `05/3-8` |
 | (Extra) CDC com Lakeflow Declarative Pipelines (ex-DLT) | ✅ | `08/3 - CDC` |
+| (Extra) Aprofundamento em pipelines declarativos (ex-DLT): ST x MV, expectations, modos, AUTO CDC/SCD, event log | ✅ | `08/1-5` + [`Resumos/Extra - DLT`](../Resumos/Extra%20-%20Pipelines%20Declarativos%20(DLT)%20-%20Aprofundamento.md) + [28 questões](../Questoes/Extra%20-%20Questoes%20Pipelines%20Declarativos%20(DLT).md) |
 
 ## Domínio 4 — Working with Lakeflow Jobs (16%)
 

@@ -30,8 +30,8 @@ A certificação valida a capacidade de utilizar a **Databricks Data Intelligenc
 | `11` | Governança de Dados | Permissões, GRANT/REVOKE, security |
 | `12` | Simulado Certificação | Simulado de Perguntas Certificação |
 | `13` | Condideração Final| Encerramento do treinamento |
-| `Resumos/` | Resumos por domínio | Um resumo por domínio do exame, incluindo o que o curso não cobre |
-| `Questoes/` | Questões de prática | Questões inéditas no estilo da prova, com gabarito comentado |
+| `Resumos/` | Resumos por domínio | Um resumo por domínio do exame, incluindo o que o curso não cobre, e aprofundamentos extras (ex.: [pipelines declarativos/DLT](Resumos/Extra%20-%20Pipelines%20Declarativos%20(DLT)%20-%20Aprofundamento.md)) |
+| `Questoes/` | Questões de prática | Questões inéditas no estilo da prova, com gabarito comentado (inclui o extra de pipelines declarativos/DLT) |
 ---
 
 ## 🎓 Sobre o Exame
